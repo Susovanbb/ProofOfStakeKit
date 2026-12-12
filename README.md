@@ -1,4 +1,3 @@
-<!-- fallback_ProofOfStakeKit_20261212230701_44223 -->
 
 # ProofOfStakeKit
 
